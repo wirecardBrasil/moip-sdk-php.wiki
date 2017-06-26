@@ -7,9 +7,12 @@ Ao iniciar sua integração com o Moip optando pelo modelo mais simples, você v
 Siga o Passo a Passo abaixo para obter suas credenciais:
 
  1. *Conta Moip*
-Se você ainda não tem uma conta Moip, crie uma conta Moip para vendedores em ambiente sandbox. [Clique aqui](https://cadastro-sandbox.moip.com.br/) para criar a conta, caso ainda não tenha.
+
+    Se você ainda não tem uma conta Moip, crie uma conta Moip para vendedores em ambiente sandbox. [Clique aqui](https://cadastro-sandbox.moip.com.br/) para criar a conta, caso ainda não tenha.
+
  2. *Chaves de Acesso*
-Acesse o menu Minha conta >> Configurações >> Chaves de Acesso para obter suas chaves de autenticação ou se preferir, [clique aqui](https://conta-sandbox.moip.com.br/configurations/api_credentials).
+
+    Acesse o menu Minha conta >> Configurações >> Chaves de Acesso para obter suas chaves de autenticação ou se preferir, [clique aqui](https://conta-sandbox.moip.com.br/configurations/api_credentials).
 
 Agora você já pode começar a codificar configurando sua autenticação, você deve inserir o token e a chave de acesso encontrados, como no exemplo abaixo:
 
