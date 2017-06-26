@@ -4,3 +4,4 @@
 
 **Clientes**
 * [[Cadastro de clientes]]
+* [[Consultar um cliente]]
