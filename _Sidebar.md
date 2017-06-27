@@ -17,7 +17,7 @@
 * [[Cancelar um pagamento pré-autorizado]]
 
 **Reembolsos**
-* [[Reembolso de pagamento]]
+* [[Reembolso de pagamentos e pedidos]]
 
 **Multi-pedidos**
 * [[Criar um multi-pedido]]
