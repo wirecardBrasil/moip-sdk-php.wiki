@@ -5,11 +5,11 @@ Nos exemplos abaixo criaremos pagamentos para um pedido criado, cada um com um m
 No caso do cartão de crédito é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture``` passando **```true```** como parâmetro.
 ```php
 try {
-$expiration_month = 12;
-$expiration_year = 21;
-$number_cc = '4073020000000002';
-$cvc = '123';
-$payment = $order->payments()
+    $expiration_month = 12;
+    $expiration_year = 21;
+    $number_cc = '4073020000000002';
+    $cvc = '123';
+    $payment = $order->payments()
 	->setCreditCard($expiration_month, $expiration_year,$number_cc, $cvc, $customer)
 	->setInstallmentCount(3)
 	->setStatementDescriptor('teste de pag')
@@ -17,7 +17,7 @@ $payment = $order->payments()
 	->execute();
 	print_r($payment);
 } catch (Exception $e) {
-	printf($e->__toString());
+    printf($e->__toString());
 }
 ```
 
@@ -33,12 +33,12 @@ $logo_uri = 'https://cdn.moip.com.br/wp-content/uploads/2016/05/02163352/logo-mo
 $expiration_date = new DateTime();
 $instruction_lines = ['INSTRUÇÃO 1', 'INSTRUÇÃO 2', 'INSTRUÇÃO 3'];
 try {
-	$payment = $order->payments()  
+    $payment = $order->payments()  
         ->setBoleto($expiration_date, $logo_uri, $instruction_lines)
         ->execute();
-        print_r($payment);
+    print_r($payment);
 } catch (Exception $e) {
-	printf($e->__toString());
+    printf($e->__toString());
 }
 ```
 
@@ -50,14 +50,14 @@ No pagamento por débito online também são enviados apenas 3 parâmetros:
  - Número do banco representado pela variável  ```$bank_number```.
 ```php
 try {
-	$bank_number = '001';
-	$return_uri = 'https://moip.com.br';
-	$expiration_date = new DateTime();
-	$payment = $order->payments()                    
-		->setOnlineBankDebit($bank_number, $expiration_date, $return_uri)
-		->execute();
-	print_r($payment);
+    $bank_number = '001';
+    $return_uri = 'https://moip.com.br';
+    $expiration_date = new DateTime();
+    $payment = $order->payments()                    
+        ->setOnlineBankDebit($bank_number, $expiration_date, $return_uri)
+        ->execute();
+    print_r($payment);
 } catch (Exception $e) {
-	printf($e->__toString());
+    printf($e->__toString());
 }
 ```
