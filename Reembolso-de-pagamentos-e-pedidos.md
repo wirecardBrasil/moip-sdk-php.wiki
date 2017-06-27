@@ -1,5 +1,5 @@
-### Reembolsando um pagamento
-É possível realizar reembolsos parciais e totais de pagamentos e pedidos com os métodos disponíveis para cartão de crédito e conta bancária.
+### Reembolsando um pagamento ou pedido
+É possível realizar reembolsos parciais e totais de pagamentos e pedidos com os métodos disponíveis para cartão de crédito e conta bancária. Na SDK de PHP o que diferencia o reembolso de um pedido ou pagamento é se a propriedade **```$order```** do objeto **```Refund```**  é nulo ou não, se não estiver nulo a API faz a requisição para o reembolso do **pedido**, do contrário faz para o **pagamento**.
 
 ####  Cartão de Crédito
 
