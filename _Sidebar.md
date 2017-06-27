@@ -23,7 +23,7 @@
 * [[Criar um multi-pedido]]
 * [[Consultar um multi-pedido]]
 
-OAuth (Moip Connect)
+**OAuth (Moip Connect)**
 * [[OAuth]]
 
 **Conta Moip**
