@@ -1,0 +1,2 @@
+### Consultando um multi-pagamento
+A consulta de um multi-pagamento é exatamente igual à consulta de um pagamento comum, siga para a seção de [consulta de pagamento](https://github.com/moip/moip-sdk-php/wiki/Consultar-um-pagamento) para ver mais detalhes.
