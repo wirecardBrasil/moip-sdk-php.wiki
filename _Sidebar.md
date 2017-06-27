@@ -16,3 +16,6 @@
 * [[Consultar um pagamento]]
 * [[Capturar um pagamento pré-autorizado]]
 * [[Cancelar um pagamento pré-autorizado]]
+
+**Reembolsos**
+* [[Reembolso de pagamento]]
