@@ -10,3 +10,9 @@
 **Pedidos**
 * [[Criar um pedido]]
 * [[Consultar um pedido]]
+
+**Pagamentos**
+* [[Criar um pagamento]]
+* [[Consultar um pagamento]]
+* [[Capturar um pagamento pré-autorizado]]
+* [[Cancelar um pagamento pré-autorizado]]
