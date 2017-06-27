@@ -19,3 +19,7 @@
 
 **Reembolsos**
 * [[Reembolso de pagamento]]
+
+**Multi-pedidos**
+* [[Criar um multi-pedido]]
+* [[Consultar um multi-pedido]]
