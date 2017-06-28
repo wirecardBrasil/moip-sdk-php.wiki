@@ -1,5 +1,7 @@
 ### Criando um pagamento
-Nos exemplos abaixo criaremos pagamentos para um pedido criado, cada um com um método de pagamento diferente. Note que é preciso passar o cliente, no caso passamos através da variável ```$customer```.
+Nos exemplos abaixo criaremos pagamentos para um pedido criado, cada um com um método de pagamento diferente. 
+
+Note que é preciso passar o cliente, no caso passamos através da variável ```$customer```, no exemplo ela é um objeto do tipo **```Customer```**, você pode conferir como cadastrar um novo cliente ou obter um cliente já cadastrado nas seções [[Cadastro de clientes]] e [[Consultar um cliente]].
 
 #### Cartão de crédito
 No caso do cartão de crédito é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture``` passando **```true```** como parâmetro.
