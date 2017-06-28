@@ -25,6 +25,8 @@
 
 **OAuth (Moip Connect)**
 * [[OAuth]]
+* [[Gerar token OAuth]]
+* [[Solicitar permissões de acesso ao usuário]]
 
 **Conta Moip**
 * [[Criar uma conta Moip]]
