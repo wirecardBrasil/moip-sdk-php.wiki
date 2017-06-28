@@ -1,7 +1,7 @@
 ### Gerando token OAuth
 Abaixo usaremos o método **```authorize```**  para gerar o token OAuth e receber o accessToken. Note que é necessário instanciar o objeto **```Connect```**  e passar os parâmetros como no exemplo abaixo. 
 
-Usamos a variável **```$code```** para enviar o code recebido pela permissão do usuário(inserir link) e inserimos no objeto com o método **```setCode```**.
+Usamos a variável **```$code```** para enviar o code recebido pela [permissão do usuário](https://github.com/moip/moip-sdk-php/wiki/Solicitar-permiss%C3%B5es-de-acesso-ao-usu%C3%A1rio) e inserimos no objeto com o método **```setCode```**.
 
 **A URL passada como atributo deve ser exatamente a mesma que foi cadastrada na criação do APP, caso haja alguma divergência não será possível recuperar o accessToken.** 
 
