@@ -25,6 +25,7 @@
 
 **Multi-pagamentos**
 * [[Criar um multi-pagamento]]
+* [[Consultar um multi-pagamento]]
 
 **OAuth (Moip Connect)**
 * [[OAuth]]
