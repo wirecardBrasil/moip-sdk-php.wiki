@@ -1,5 +1,17 @@
 ### Criando um pedido
 No exemplo abaixo criaremos um novo pedido. Adicionaremos seus itens, além de valores de acréscimo, desconto e frete.
+
+#### Sobre os métodos usados
+
+- **addItem**: adiciona um novo item ao pedido;
+- **setShippingAmount**: insere o valor do frete no pedido, no exemplo colocamos 3000 que representa 30,00;
+- **setAddition**: insere um valor de acréscimo no pedido, no exemplo colocamos 1000 que representa 10,00;
+- **setDiscount**: insere um valor de desconto no pedido, no exemplo colocamos 5000 que representa 50,00;
+- **setCostumer**: insere o cliente ao qual o pedido pertence, a variável ```$customer``` no exemplo é um objeto do tipo **```Customer```** que é o cliente ao qual o pedido pertence, você pode conferir como cadastrar um novo cliente ou obter um cliente já cadastrado nas seções [[Cadastro de clientes]] e [[Consultar um cliente]];
+- **create**: cria efetivamente o pedido fazendo a requisição para a API do Moip.
+
+A variável ```$moip``` no exemplo é um objeto do tipo **```Moip```** que garante a autenticação básica, como você pode conferir na seção [Como Começar](https://github.com/moip/moip-sdk-php/wiki/Como-Come%C3%A7ar).
+
 ```php
 try {
     $order = $moip->orders()->setOwnId(uniqid())
