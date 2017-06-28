@@ -1,6 +1,8 @@
 ### Cadastrando um cliente
 No exemplo abaixo será criado um cliente, associando endereço de entrega e de cobrança.
 
+A variável ```$moip``` no exemplo é um objeto do tipo **```Moip```** que garante a autenticação básica, como você pode conferir na seção [Como Começar](https://github.com/moip/moip-sdk-php/wiki/Como-Come%C3%A7ar).
+
 ```php
 try {
     $customer = $moip->customers()->setOwnId(uniqid())
