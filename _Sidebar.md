@@ -23,6 +23,9 @@
 * [[Criar um multi-pedido]]
 * [[Consultar um multi-pedido]]
 
+**Multi-pagamentos**
+* [[Criar um multi-pagamento]]
+
 **OAuth (Moip Connect)**
 * [[OAuth]]
 * [[Gerar token OAuth]]
