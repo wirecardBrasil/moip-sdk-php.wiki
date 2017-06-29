@@ -1,6 +1,8 @@
 ### Reembolsando um pagamento ou pedido
 É possível realizar reembolsos parciais e totais de pagamentos e pedidos com os métodos disponíveis para cartão de crédito e conta bancária. Na SDK de PHP o que diferencia o reembolso de um pedido ou pagamento é se a propriedade **```$order```** do objeto **```Refund```**  é nulo ou não, se não estiver nulo a API faz a requisição para o reembolso do **pedido**, do contrário faz para o **pagamento**.
 
+Todos os exemplos abaixo usam a variável  **```$payment```** para representar o objeto de pagamento que desejam fazer reembolso, para recuperar um pagamento já adicionado consulte a seção de [[Consultar um pagamento]]. 
+
 ####  Cartão de Crédito
 
 ##### Reembolso Parcial
