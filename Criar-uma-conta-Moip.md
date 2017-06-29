@@ -1,5 +1,7 @@
 ### Criando uma conta Moip
-O recurso de criação de conta usa **autenticação OAuth** (inserir link aqui), todos os atributos usados no exemplo abaixo são obrigatórios.
+O recurso de criação de conta usa **autenticação OAuth**, no exemplo abaixo utilizamos a variável $moip para armazenar o objeto Moip com a autenticação OAuth, você pode encontrar exemplos de como utilizar a autenticação OAuth [aqui](https://github.com/moip/moip-sdk-php/wiki/OAuth). 
+
+Todos os parâmetros usados nos métodos do exemplo abaixo são obrigatórios.
 ```php
 try {
     $street = 'Rua de teste';
@@ -16,7 +18,7 @@ try {
     $identity_document = '4737283560';
     $issuer = 'SSP';
     $issue_date = '2015-06-23';
-    $account = $this->moip->accounts()
+    $account = $moip->accounts()
         ->setName('Fulano')
         ->setLastName('De Tal')
         ->setEmail('fulano@email2.com')
