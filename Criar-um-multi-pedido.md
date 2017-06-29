@@ -1,5 +1,7 @@
 ### Criando um multi-pedido
-No exemplo abaixo criaremos um multi-pedido, a implementação é bem parecida com a criação de um pedido normal. 
+No exemplo abaixo criaremos um multi-pedido, a implementação é bem parecida com a criação de um pedido normal.
+
+A variável ```$moip``` no exemplo é um objeto do tipo **```Moip```** que garante a autenticação básica, como você pode conferir na seção [[Como Começar]]. 
 
 **Note que a grande diferença  é que cada pedido deve ter um recebedor primário.**
 ```php
