@@ -6,6 +6,26 @@ Note que é preciso passar o cliente, no caso passamos através da variável ```
 
 #### Cartão de crédito
 No caso do cartão de crédito é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture``` passando **```true```** como parâmetro.
+
+##### Sem certificação PCI
+Sem a certificação PCI é necessário criptografar os dados sensíveis do cartão para dar mais segurança às transações, você pode encontrar como criptografar seus dados nesse [link](https://dev.moip.com.br/docs/criptografia). Após a criptografia nós usaremos a hash gerada no método ```setCreditCardHash```.
+```php
+try {
+    $hash = 'i1naupwpTLrCSXDnigLLTlOgtm+xBWo6iX54V/hSyfBeFv3rvqa1VyQ8/pqWB2JRQX2GhzfGppXFPCmd/zcmMyDSpdnf1GxHQHmVemxu4AZeNxs+TUAbFWsqEWBa6s95N+O4CsErzemYZHDhsjEgJDe17EX9MqgbN3RFzRmZpJqRvqKXw9abze8hZfEuUJjC6ysnKOYkzDBEyQibvGJjCv3T/0Lz9zFruSrWBw+NxWXNZjXSY0KF8MKmW2Gx1XX1znt7K9bYNfhA/QO+oD+v42hxIeyzneeRcOJ/EXLEmWUsHDokevOkBeyeN4nfnET/BatcDmv8dpGXrTPEoxmmGQ==';
+    $payment = $multiorder->multipayments()
+        ->setCreditCardHash($hash, $customer)
+	->setInstallmentCount(3)
+	->setStatementDescriptor('teste de pag')
+	->setDelayCapture(false)
+	->execute();
+	print_r($payment);
+} catch (Exception $e) {
+    printf($e->__toString());
+}
+```
+
+##### Com certificação PCI
+Com a certificação PCI o método que deve ser usado para pagamentos com cartão de crédito é o```setCreditCard```.
 ```php
 try {
     $expiration_month = 12;
