@@ -14,6 +14,7 @@
 
 **Pagamentos**
 * [[Criar um pagamento]]
+* [[Criar um pedido com split de pagamentos]]
 * [[Consultar um pagamento]]
 * [[Capturar um pagamento pré-autorizado]]
 * [[Cancelar um pagamento pré-autorizado]]
