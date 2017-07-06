@@ -9,5 +9,5 @@ use Moip\Moip;
 use Moip\Auth\OAuth;
 
 $access_token = '33031e2aad484051b89030487e59d133_v2';
-$moip = new Moip(new OAuth($acess_token), Moip::ENDPOINT_SANDBOX);
+$moip = new Moip(new OAuth($access_token), Moip::ENDPOINT_SANDBOX);
 ```
