@@ -8,6 +8,11 @@ No exemplo abaixo criaremos um novo pedido. Adicionaremos seus itens, além de v
 - **setAddition**: insere um valor de acréscimo no pedido, no exemplo colocamos 1000 que representa 10,00;
 - **setDiscount**: insere um valor de desconto no pedido, no exemplo colocamos 5000 que representa 50,00;
 - **setCostumer**: insere o cliente ao qual o pedido pertence, a variável ```$customer``` no exemplo é um objeto do tipo **```Customer```** que é o cliente ao qual o pedido pertence, você pode conferir como cadastrar um novo cliente ou obter um cliente já cadastrado nas seções [[Cadastro de clientes]] e [[Consultar um cliente]];
+- **addReceiver**: adiciona um recebedor ao pedido, podendo determinar:
+  - número da conta Moip através do 1º parâmetro (campo obrigatório);
+  - tipo do recebedor: primário ou secundário através do 2º parâmetro (campo obrigatório);
+  - qual valor receberá através dos 3º (valor fixo) e 4º parâmetros (valor percentual);
+  - quem é o pagador da taxa Moip: ```true``` ou ```false``` (caso nenhum seja informado o pagador da taxa será o primário inserido).
 - **create**: cria efetivamente o pedido fazendo a requisição para a API do Moip.
 
 A variável ```$moip``` no exemplo é um objeto do tipo **```Moip```** que garante a autenticação básica, como você pode conferir na seção [Como Começar](https://github.com/moip/moip-sdk-php/wiki/Como-Come%C3%A7ar).
@@ -22,6 +27,8 @@ try {
 	->setAddition(1000)
 	->setDiscount(5000)
         ->setCustomer($customer)
+        ->addReceiver('MPA-VB5OGTVPCI52', 'PRIMARY', 30000, NULL, false)
+        ->addReceiver('MPA-IFYRB1HBL73Z', 'SECONDARY', 2000, NULL, true);
         ->create();
 
     print_r($order);
