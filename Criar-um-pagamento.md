@@ -34,8 +34,9 @@ try {
     $expiration_year = 21;
     $number_cc = '4073020000000002';
     $cvc = '123';
+    $store_cc = true;
     $payment = $order->payments()
-	->setCreditCard($expiration_month, $expiration_year,$number_cc, $cvc, $customer)
+	->setCreditCard($expiration_month, $expiration_year,$number_cc, $cvc, $customer, $store_cc)
 	->setInstallmentCount(3)
 	->setStatementDescriptor('teste de pag')
 	->setDelayCapture(false)
