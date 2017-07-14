@@ -14,6 +14,7 @@
 
 **Pagamentos**
 * [[Criar um pagamento]]
+* [[Criar um pagamento com custódia]]
 * [[Criar um pedido com split de pagamentos]]
 * [[Consultar um pagamento]]
 * [[Capturar um pagamento pré-autorizado]]
@@ -23,6 +24,7 @@
 * [[Reembolso de pagamentos e pedidos]]
 
 **Custódia**
+* [[Criar um pagamento com custódia]]
 * [[Liberação de custódia]]
 
 **Multi-pedidos**
