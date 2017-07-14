@@ -8,6 +8,10 @@ No exemplo abaixo criaremos um novo pedido. Adicionaremos seus itens, além de v
 - **setAddition**: insere um valor de acréscimo no pedido, no exemplo colocamos 1000 que representa 10,00;
 - **setDiscount**: insere um valor de desconto no pedido, no exemplo colocamos 5000 que representa 50,00;
 - **setCostumer**: insere o cliente ao qual o pedido pertence, a variável ```$customer``` no exemplo é um objeto do tipo **```Customer```** que é o cliente ao qual o pedido pertence, você pode conferir como cadastrar um novo cliente ou obter um cliente já cadastrado nas seções [[Cadastro de clientes]] e [[Consultar um cliente]];
+- **addInstallmentCheckoutPreferences**: configura os planos de parcelamento para o **checkout Moip**:
+  - 1º parâmetro define o limitador das parcelas; 
+  - 2º parâmetro define valor de desconto para a parcela (caso haja);
+  - 3º parâmetro define valor adicional para a parcela (caso haja).
 - **addReceiver**: adiciona um recebedor ao pedido, podendo determinar:
   - número da conta Moip através do 1º parâmetro (campo obrigatório);
   - tipo do recebedor: primário ou secundário através do 2º parâmetro (campo obrigatório);
@@ -27,6 +31,7 @@ try {
 	->setAddition(1000)
 	->setDiscount(5000)
         ->setCustomer($customer)
+        ->addInstallmentCheckoutPreferences([1, 6], 0, 100);
         ->addReceiver('MPA-VB5OGTVPCI52', 'PRIMARY', 30000, NULL, false)
         ->addReceiver('MPA-IFYRB1HBL73Z', 'SECONDARY', 2000, NULL, true);
         ->create();
