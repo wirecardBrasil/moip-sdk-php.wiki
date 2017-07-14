@@ -22,6 +22,9 @@
 **Reembolsos**
 * [[Reembolso de pagamentos e pedidos]]
 
+**Custódia**
+* [[Liberação de custódia]]
+
 **Multi-pedidos**
 * [[Criar um multi-pedido]]
 * [[Consultar um multi-pedido]]
