@@ -6,7 +6,7 @@ A variável ```$order``` no exemplo é um objeto do tipo **```Orders```** que é
 Note que é preciso passar o cliente, no caso passamos através da variável ```$customer```, no exemplo ela é um objeto do tipo **```Customer```**, você pode conferir como cadastrar um novo cliente ou obter um cliente já cadastrado nas seções [[Cadastro de clientes]] e [[Consultar um cliente]].
 
 #### Cartão de crédito
-No caso do cartão de crédito é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture``` passando **```true```** como parâmetro.
+No caso do cartão de crédito é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture```.
 
 ##### Sem certificação PCI
 Sem a certificação PCI é necessário criptografar os dados sensíveis do cartão para dar mais segurança às transações, você pode encontrar como criptografar seus dados nesse [link](https://dev.moip.com.br/docs/criptografia). Após a criptografia nós usaremos a hash gerada no método ```setCreditCardHash```.
@@ -17,7 +17,6 @@ try {
         ->setCreditCardHash($hash, $customer)
 	->setInstallmentCount(3)
 	->setStatementDescriptor('teste de pag')
-	->setDelayCapture(false)
 	->execute();
 	print_r($payment);
 } catch (Exception $e) {
@@ -39,7 +38,6 @@ try {
 	->setCreditCard($expiration_month, $expiration_year,$number_cc, $cvc, $customer, $store_cc)
 	->setInstallmentCount(3)
 	->setStatementDescriptor('teste de pag')
-	->setDelayCapture(false)
 	->execute();
 	print_r($payment);
 } catch (Exception $e) {
