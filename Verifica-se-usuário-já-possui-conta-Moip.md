@@ -14,5 +14,3 @@ checkExistence(CPF) que faz esse papel de verificar se um usuário existe na Moi
 `Método funcionando `
 
  `$moip->accounts()->checkExistence(CPF);`
-
-Gostaria de saber se tem algum problema usar esse método e o por que temos um método diferente na documentação?
