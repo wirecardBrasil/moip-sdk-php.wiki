@@ -1,20 +1,20 @@
 ### Criando um pagamento
 Nos exemplos abaixo criaremos pagamentos para um pedido já criado, cada um com um método de pagamento diferente.
 
-A variável ```$order``` no exemplo é um objeto do tipo **```Orders```**, que é o pedido para qual o pagamento será adicionado. Você pode conferir como cadastrar um novo pedido ou obter um pedido já cadastrado nas seções [[Criar um pedido]] ou [[Consultar um pedido]]. 
+A variável ```$order```, no exemplo, é um objeto do tipo **```Orders```**, que é o pedido no qual o pagamento será adicionado. Você pode conferir como cadastrar um novo pedido ou obter um pedido já cadastrado nas seções [[Criar um pedido]] ou [[Consultar um pedido]]. 
 
-Note que é preciso passar o cliente, no caso passamos através da variável ```$customer```, no exemplo ela é um objeto do tipo **```Customer```**, você pode conferir como cadastrar um novo cliente ou obter um cliente já cadastrado nas seções [[Cadastro de clientes]] e [[Consultar um cliente]].
+No caso de um pagamento por cartão de crédito, note que é preciso passar o pagador (portador do cartão), através da variável ```$holder```, que carrega um objeto do tipo **```Holder```**.
 
 #### Cartão de crédito
-No caso do cartão de crédito é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture```.
+Para pagamentos feitos por cartão de crédito, é possível parcelar, por isso o método ```setInstallmentCount``` determina o número de parcelas. Também é possível criar pagamentos pré-autorizados usando o método ```setDelayCapture```.
 
 ##### Sem certificação PCI
-Sem a certificação PCI é necessário criptografar os dados sensíveis do cartão para dar mais segurança às transações, você pode encontrar como criptografar seus dados nesse [link](https://dev.moip.com.br/docs/criptografia). Após a criptografia nós usaremos a hash gerada no método ```setCreditCardHash```.
+Sem a certificação PCI é necessário criptografar os dados sensíveis do cartão para dar mais segurança às transações. Você pode encontrar como criptografar seus dados neste [link](https://dev.moip.com.br/docs/criptografia). Após a criptografia nós usaremos a hash gerada no método ```setCreditCardHash```.
 ```php
 try {
     $hash = 'i1naupwpTLrCSXDnigLLTlOgtm+xBWo6iX54V/hSyfBeFv3rvqa1VyQ8/pqWB2JRQX2GhzfGppXFPCmd/zcmMyDSpdnf1GxHQHmVemxu4AZeNxs+TUAbFWsqEWBa6s95N+O4CsErzemYZHDhsjEgJDe17EX9MqgbN3RFzRmZpJqRvqKXw9abze8hZfEuUJjC6ysnKOYkzDBEyQibvGJjCv3T/0Lz9zFruSrWBw+NxWXNZjXSY0KF8MKmW2Gx1XX1znt7K9bYNfhA/QO+oD+v42hxIeyzneeRcOJ/EXLEmWUsHDokevOkBeyeN4nfnET/BatcDmv8dpGXrTPEoxmmGQ==';
     $payment = $order->payments()
-        ->setCreditCardHash($hash, $customer)
+        ->setCreditCardHash($hash, $holder)
 	->setInstallmentCount(3)
 	->setStatementDescriptor('teste de pag')
 	->execute();
@@ -35,7 +35,7 @@ try {
     $cvc = '123';
     $store_cc = true;
     $payment = $order->payments()
-	->setCreditCard($expiration_month, $expiration_year,$number_cc, $cvc, $customer, $store_cc)
+	->setCreditCard($expiration_month, $expiration_year,$number_cc, $cvc, $holder, $store_cc)
 	->setInstallmentCount(3)
 	->setStatementDescriptor('teste de pag')
 	->execute();
