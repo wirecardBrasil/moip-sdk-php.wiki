@@ -33,7 +33,7 @@ try {
         ->setCustomer($customer)
         ->addInstallmentCheckoutPreferences([1, 6], 0, 100);
         ->addReceiver('MPA-VB5OGTVPCI52', 'PRIMARY', 30000, NULL, false)
-        ->addReceiver('MPA-IFYRB1HBL73Z', 'SECONDARY', 2000, NULL, true);
+        ->addReceiver('MPA-IFYRB1HBL73Z', 'SECONDARY', 2000, NULL, true)
         ->create();
 
     print_r($order);
